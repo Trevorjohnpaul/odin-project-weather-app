@@ -1,0 +1,19 @@
+{
+  "name": "project-weather-app",
+  "version": "1.0.0",
+  "main": "index.js",
+ "scripts": {
+  "start": "webpack serve",
+  "build": "webpack"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "html-webpack-plugin": "^5.3.1",
+    "webpack": "^5.114.3",
+    "webpack-cli": "^7.3.3",
+    "webpack-dev-server": "^6.4.1"
+  }
+}

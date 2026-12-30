@@ -1,0 +1,68 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 30px;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+#content {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 25px;
+  background-color: white;
+  border-radius: 8px;
+}
+
+h1 {
+  text-align: center;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  background-color: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+#weather-display {
+  text-align: center;
+}
+
+#temperature {
+  font-size: 40px;
+  margin: 15px 0;
+}
+
+#conditions {
+  font-size: 18px;
+}
+
+#humidity,
+#wind-speed {
+  color: #666;
+}
+
+#unit-toggle {
+  margin-top: 15px;
+}

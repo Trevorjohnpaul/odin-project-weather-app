@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+</head>
+<body>
+  <div id="content">
+    <h1>Weather App</h1>
+
+    <form id="search-form">
+      <input
+        type="text"
+        id="location-input"
+        placeholder="Enter a city"
+        required
+      />
+      <button type="submit">Search</button>
+    </form>
+
+    <div id="weather-display">
+      <h2 id="location"></h2>
+      <h3 id="temperature"></h3>
+      <p id="conditions"></p>
+      <p id="humidity"></p>
+      <p id="status"></p>
+     <p id="error-message"></p>
+      <p id="wind-speed"></p>
+
+      <button id="unit-toggle">Switch to °F</button>
+    </div>
+  </div>
+</body>
+</html>
